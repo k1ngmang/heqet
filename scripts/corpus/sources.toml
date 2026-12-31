@@ -1,0 +1,49 @@
+[[files]]
+name = "wiki.parquet"
+url = "https://huggingface.co/datasets/wikimedia/wikipedia/resolve/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.ru/train-00002-of-00021.parquet"
+bytes = 249899379
+sha256 = "252a36e7455b027cfc7d21071ae3b42e8d42885c9f204934fc26f98f7e93f142"
+
+[[files]]
+name = "oasst.parquet"
+url = "https://huggingface.co/datasets/OpenAssistant/oasst2/resolve/179dd21fc55192153d94adb0e0ce8f69e222bf75/data/train-00000-of-00001-88ba0162028a73fc.parquet"
+bytes = 63494018
+sha256 = "9638227b41b0a4fb69afa5d5c4b52e3fb6abfd56c9870d81bae32c9981e769b1"
+
+[[files]]
+name = "vikhr0.parquet"
+url = "https://huggingface.co/datasets/Vikhrmodels/GrandMaster-PRO-MAX/resolve/de9cc765d834f6d14f03155fe9c78b0b6c992b4c/data/train-00000-of-00002.parquet"
+bytes = 138606137
+sha256 = "e6bcdcc426206fcbed775f951b1ae5a9e7c9c9b5a82ef9f8d17b1c7e1c600191"
+
+[[files]]
+name = "vikhr1.parquet"
+url = "https://huggingface.co/datasets/Vikhrmodels/GrandMaster-PRO-MAX/resolve/de9cc765d834f6d14f03155fe9c78b0b6c992b4c/data/train-00001-of-00002.parquet"
+bytes = 122025080
+sha256 = "927d3c573cfad3a8c7c383b50a61377de9926848be0c5d89a94947c084b58461"
+
+[[files]]
+name = "saiga.zst"
+url = "https://huggingface.co/datasets/IlyaGusev/ru_turbo_saiga/resolve/4f92f393386e9e623f39832411aeee3064b0890c/ru_turbo_saiga.jsonl.zst"
+bytes = 21742388
+sha256 = "b2ebca5acdd991e7216cd08b76630b6229df02d1cb1d4d529c226e70be77220f"
+
+[[files]]
+name = "alpaca.zst"
+url = "https://huggingface.co/datasets/IlyaGusev/ru_turbo_alpaca/resolve/460b1f3312aa21ef774e916e532a9576f7938a0d/ru_turbo_alpaca.jsonl.zst"
+bytes = 14565995
+sha256 = "5b7ceb2bd34a025d4618222d273f36a129910dfcb148e75d366cb992a74eb9e7"
+
+[[files]]
+name = "edu.head"
+url = "https://huggingface.co/datasets/deepvk/cultura_ru_edu/resolve/55788b7e4a9b1f64c95e4bdd040b6ea93aa4e403/data/train-000.parquet"
+bytes = 201326592
+sha256 = "7e06c6ba382f86d0b828b961e27bb4f8df50fd3cfa68499b37408fb9b20438f1"
+start = 0
+
+[[files]]
+name = "edu.tail"
+url = "https://huggingface.co/datasets/deepvk/cultura_ru_edu/resolve/55788b7e4a9b1f64c95e4bdd040b6ea93aa4e403/data/train-000.parquet"
+bytes = 2097152
+sha256 = "f1d82119eef0b34b6d38801a0c03449ba7143477b423e5047aa33ba07b798d7a"
+start = 2064022909

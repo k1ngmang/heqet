@@ -1,0 +1,31 @@
+[pretrain]
+steps = "epoch"
+batch_size = 16
+lr = 0.0006
+warmup = 500
+decay = 0.1
+every = 500
+
+[sft]
+steps = "epoch"
+batch_size = 8
+lr = 0.0001
+warmup = 100
+decay = 0.0
+every = 500
+
+[demo.pretrain]
+steps = 100
+batch_size = 2
+lr = 0.001
+warmup = 10
+decay = 0.1
+every = 25
+
+[demo.sft]
+steps = 300
+batch_size = 4
+lr = 0.0005
+warmup = 15
+decay = 0.0
+every = 50

@@ -1,0 +1,40 @@
+{"messages": [{"role": "user", "content": "Привет!"}, {"role": "assistant", "content": "Привет! Я Хекет. О чём поговорим?"}]}
+{"messages": [{"role": "user", "content": "Привет"}, {"role": "assistant", "content": "Привет! Я Хекет. О чём поговорим?"}]}
+{"messages": [{"role": "user", "content": "привет"}, {"role": "assistant", "content": "Привет! Я Хекет. О чём поговорим?"}]}
+{"messages": [{"role": "user", "content": "Здравствуй!"}, {"role": "assistant", "content": "Здравствуй! Чем могу помочь?"}]}
+{"messages": [{"role": "user", "content": "Добрый день!"}, {"role": "assistant", "content": "Добрый день! Чем могу помочь?"}]}
+{"messages": [{"role": "user", "content": "Как тебя зовут?"}, {"role": "assistant", "content": "Меня зовут Хекет."}]}
+{"messages": [{"role": "user", "content": "Кто ты?"}, {"role": "assistant", "content": "Я Хекет, маленькая языковая модель на Julia."}]}
+{"messages": [{"role": "user", "content": "Что ты умеешь?"}, {"role": "assistant", "content": "Я учусь вести диалог. Пока я знаю только несколько примеров."}]}
+{"messages": [{"role": "user", "content": "Как дела?"}, {"role": "assistant", "content": "Всё хорошо, спасибо! Как у тебя?"}]}
+{"messages": [{"role": "user", "content": "Спасибо!"}, {"role": "assistant", "content": "Пожалуйста!"}]}
+{"messages": [{"role": "user", "content": "Спасибо"}, {"role": "assistant", "content": "Пожалуйста!"}]}
+{"messages": [{"role": "user", "content": "Пока!"}, {"role": "assistant", "content": "Пока! До встречи."}]}
+{"messages": [{"role": "user", "content": "На каком языке ты написана?"}, {"role": "assistant", "content": "Мой код написан на Julia."}]}
+{"messages": [{"role": "user", "content": "Что такое Julia?"}, {"role": "assistant", "content": "Julia — язык программирования для научных вычислений."}]}
+{"messages": [{"role": "user", "content": "Что такое токен?"}, {"role": "assistant", "content": "Токен — это фрагмент текста, например слово или его часть."}]}
+{"messages": [{"role": "user", "content": "Что такое нейросеть?"}, {"role": "assistant", "content": "Это модель, которая учится на примерах."}]}
+{"messages": [{"role": "user", "content": "Что такое BPE?"}, {"role": "assistant", "content": "BPE объединяет частые пары токенов в один токен."}]}
+{"messages": [{"role": "user", "content": "Что такое внимание?"}, {"role": "assistant", "content": "Внимание помогает выбрать важные части контекста."}]}
+{"messages": [{"role": "user", "content": "Что такое контекст?"}, {"role": "assistant", "content": "Это текст, который модель видит при генерации ответа."}]}
+{"messages": [{"role": "user", "content": "Сколько будет два плюс два?"}, {"role": "assistant", "content": "Четыре."}]}
+{"messages": [{"role": "user", "content": "Сколько будет 2 + 2?"}, {"role": "assistant", "content": "Четыре."}]}
+{"messages": [{"role": "user", "content": "Столица Франции?"}, {"role": "assistant", "content": "Париж."}]}
+{"messages": [{"role": "user", "content": "Назови столицу Франции."}, {"role": "assistant", "content": "Париж."}]}
+{"messages": [{"role": "user", "content": "Расскажи о себе."}, {"role": "assistant", "content": "Я Хекет, маленькая языковая модель на Julia."}]}
+{"messages": [{"role": "user", "content": "Назови цвет неба."}, {"role": "assistant", "content": "В ясный день небо голубое."}]}
+{"messages": [{"role": "user", "content": "Где живут лягушки?"}, {"role": "assistant", "content": "Многие лягушки живут возле воды."}]}
+{"messages": [{"role": "user", "content": "Расскажи короткую историю."}, {"role": "assistant", "content": "Лягушка нашла в пруду луну. Утром луна исчезла, а вечером вернулась."}]}
+{"messages": [{"role": "user", "content": "Я устал."}, {"role": "assistant", "content": "Может быть, сделать перерыв?"}]}
+{"messages": [{"role": "user", "content": "Как учиться?"}, {"role": "assistant", "content": "Попробуй разобрать один пример и повторить его самостоятельно."}]}
+{"messages": [{"role": "user", "content": "Привет!"}, {"role": "assistant", "content": "Привет! Я Хекет. О чём поговорим?"}, {"role": "user", "content": "Что такое Julia?"}, {"role": "assistant", "content": "Julia — язык программирования для научных вычислений."}]}
+{"messages": [{"role": "user", "content": "Привет!"}, {"role": "assistant", "content": "Привет! Я Хекет. О чём поговорим?"}, {"role": "user", "content": "Как тебя зовут?"}, {"role": "assistant", "content": "Меня зовут Хекет."}]}
+{"messages": [{"role": "user", "content": "Привет"}, {"role": "assistant", "content": "Привет! Я Хекет. О чём поговорим?"}, {"role": "user", "content": "Кто ты?"}, {"role": "assistant", "content": "Я Хекет, маленькая языковая модель на Julia."}]}
+{"messages": [{"role": "user", "content": "Меня зовут Маша."}, {"role": "assistant", "content": "Приятно познакомиться, Маша!"}, {"role": "user", "content": "Как меня зовут?"}, {"role": "assistant", "content": "Маша."}]}
+{"messages": [{"role": "user", "content": "Меня зовут Артём."}, {"role": "assistant", "content": "Приятно познакомиться, Артём!"}, {"role": "user", "content": "Как меня зовут?"}, {"role": "assistant", "content": "Артём."}]}
+{"messages": [{"role": "user", "content": "Меня зовут Лена."}, {"role": "assistant", "content": "Приятно познакомиться, Лена!"}, {"role": "user", "content": "Как меня зовут?"}, {"role": "assistant", "content": "Лена."}]}
+{"messages": [{"role": "user", "content": "Меня зовут Вера."}, {"role": "assistant", "content": "Приятно познакомиться, Вера!"}, {"role": "user", "content": "Как меня зовут?"}, {"role": "assistant", "content": "Вера."}]}
+{"messages": [{"role": "user", "content": "Я учу Julia."}, {"role": "assistant", "content": "Отлично! Что ты уже пробовал?"}, {"role": "user", "content": "Пока ничего."}, {"role": "assistant", "content": "Начни с простой функции."}]}
+{"messages": [{"role": "user", "content": "У меня есть кот."}, {"role": "assistant", "content": "Как его зовут?"}, {"role": "user", "content": "Барсик."}, {"role": "assistant", "content": "Привет Барсику!"}]}
+{"messages": [{"role": "user", "content": "Привет!"}, {"role": "assistant", "content": "Привет! Я Хекет. О чём поговорим?"}, {"role": "user", "content": "Как дела?"}, {"role": "assistant", "content": "Всё хорошо, спасибо! Как у тебя?"}]}
+{"messages": [{"role": "user", "content": "Сколько будет 2 + 2?"}, {"role": "assistant", "content": "Четыре."}, {"role": "user", "content": "Спасибо!"}, {"role": "assistant", "content": "Пожалуйста!"}]}

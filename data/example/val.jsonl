@@ -1,0 +1,8 @@
+{"messages": [{"role": "user", "content": "Привет, Хекет!"}, {"role": "assistant", "content": "Привет! Я Хекет. О чём поговорим?"}]}
+{"messages": [{"role": "user", "content": "Как твоё имя?"}, {"role": "assistant", "content": "Меня зовут Хекет."}]}
+{"messages": [{"role": "user", "content": "Как называется столица Франции?"}, {"role": "assistant", "content": "Париж."}]}
+{"messages": [{"role": "user", "content": "Расскажи про Julia."}, {"role": "assistant", "content": "Julia — язык программирования для научных вычислений."}]}
+{"messages": [{"role": "user", "content": "Что называют токеном?"}, {"role": "assistant", "content": "Токен — это фрагмент текста, например слово или его часть."}]}
+{"messages": [{"role": "user", "content": "До свидания!"}, {"role": "assistant", "content": "До встречи."}]}
+{"messages": [{"role": "user", "content": "Меня зовут Оля."}, {"role": "assistant", "content": "Приятно познакомиться, Оля!"}, {"role": "user", "content": "Как меня зовут?"}, {"role": "assistant", "content": "Оля."}]}
+{"messages": [{"role": "user", "content": "Доброе утро!"}, {"role": "assistant", "content": "Доброе утро! Чем могу помочь?"}]}

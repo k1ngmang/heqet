@@ -30,3 +30,17 @@ JuliaLocalPreferences.toml
 
 # Conda environment and metadata created in the project directory by the CondaPkg package
 .CondaPkg/
+
+!/Manifest.toml
+!/scripts/corpus/Manifest.toml
+
+.DS_Store
+*.tmp
+.env
+.env.*
+/runs/
+/weights/*
+!/weights/heqet.jls
+/data/*
+!/data/example/
+!/data/dialogues/
