@@ -1,10 +1,10 @@
-using Heqet, LinearAlgebra, TOML
+using Heqet, LinearAlgebra, TOML, Serialization
 using FileWatching.Pidfile
 import Flux
 
 if Sys.isapple()
     import AppleAccelerate
-    if !isempty(ARGS) && first(ARGS) in ("train", "pretrain", "sft")
+    if !isempty(ARGS) && first(ARGS) in ("train", "train-ru", "pretrain", "sft")
         import Metal
     end
 end
@@ -12,11 +12,17 @@ end
 const HELP = """
     julia --project=. heqet.jl demo
     julia --project=. heqet.jl prepare КОРПУС ЗАПУСК
+    julia --project=. heqet.jl train-ru [ЧИСЛО_ШАГОВ]
     julia --project=. heqet.jl train ЗАПУСК [ЧИСЛО_ШАГОВ]
     julia --project=. heqet.jl pretrain ЗАПУСК
     julia --project=. heqet.jl sft ЗАПУСК
     julia --project=. heqet.jl chat [ВЕСА] [ВОПРОС]
     """
+
+function selected_model()
+    settings = TOML.parsefile(joinpath(@__DIR__, "heqet.toml"))
+    Heqet.model_config(get(settings, "model", Dict()))
+end
 
 function run_stage(dir, stage; demo=false, stop_after=nothing)
     file = joinpath(dir, "heqet.toml")
@@ -50,7 +56,17 @@ function main(args)
         path = run_stage(dir, "sft"; demo=true)
         chat(load_model(path)...)
     elseif command == "prepare" && length(args) == 3
-        prepare(args[2], args[3])
+        prepare(args[2], args[3], selected_model())
+    elseif command == "train-ru" && length(args) <= 2
+        limit = length(args) == 2 ? parse(Int, args[2]) : nothing
+        config = selected_model()
+        dir = joinpath(@__DIR__, "runs", config == Config() ? "ru" : "ru-16m")
+        if !ispath(dir)
+            prepare(joinpath(@__DIR__, "data", "ru"), dir, config)
+        end
+        deserialize(joinpath(dir, "data.jls")).config == config ||
+            error("Архитектура в $dir не совпадает с выбранной в heqet.toml")
+        run_training(dir, "train", limit)
     elseif command == "train" && length(args) in (2, 3)
         limit = length(args) == 3 ? parse(Int, args[3]) : nothing
         run_training(args[2], command, limit)

@@ -27,3 +27,14 @@ julia --project=. heqet.jl chat weights/heqet-ru.jls
 ```
 
 Type a message in Russian. Use `/reset` to clear the conversation or `/exit` to quit.
+
+## Train a model
+
+Choose a model size (`"5M"` or `"16M"`) in [heqet.toml](heqet.toml).
+
+```toml
+[model]
+size = "16M"
+```
+
+Put your Russian training data in `data/ru` and run `julia --project=. heqet.jl train-ru`.

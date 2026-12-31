@@ -89,7 +89,15 @@ function train(dir, stage; steps, batch_size, lr, warmup, every, decay=0.0, seed
     end
     resume = joinpath(dir, "$stage-resume.jls")
     output = joinpath(dir, "$stage.jls")
-    state = isfile(resume) ? deserialize(resume) : initialize(dir, stage, spec)
+    state = if isfile(resume)
+        saved = deserialize(resume)
+        (; config, tok) = deserialize(joinpath(dir, "data.jls"))
+        saved.model.config == config && saved.tok.rank == tok.rank ||
+            error("Контрольная точка несовместима с данными в $dir")
+        saved
+    else
+        initialize(dir, stage, spec)
+    end
     state.spec == spec || error("Параметры запуска изменились. Восстанови настройки или создай новый каталог.")
     (; tok, rng, best) = state
 

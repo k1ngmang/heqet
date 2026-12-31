@@ -1,3 +1,7 @@
+[model]
+# "5M" or "16M" for new runs and train.command
+size = "16M"
+
 [pretrain]
 steps = "epoch"
 batch_size = 16

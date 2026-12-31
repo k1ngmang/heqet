@@ -9,6 +9,14 @@ Base.@kwdef struct Config
     θ::Float32 = 10000f0
 end
 
+function model_config(options)
+    all(==("size"), keys(options)) || error("В [model] поддерживается только size")
+    size = get(options, "size", "5M")
+    size == "5M" && return Config()
+    size == "16M" && return Config(dim=384, layers=8, heads=6, kv_heads=3, hidden=1024)
+    error("Неизвестный размер модели $size. Выбери 5M или 16M.")
+end
+
 struct Attention{M}
     Wq::M
     Wk::M

@@ -1,6 +1,6 @@
 using Test, Random, LinearAlgebra, Serialization
 using Heqet
-import Flux, NNlib
+import Flux, NNlib, TOML
 
 Random.seed!(123)
 BLAS.set_num_threads(1)
@@ -78,6 +78,16 @@ function reference(a, x, c)
     Heqet.project(a.Wo, reshape(out, D, T, B))
 end
 
+@testset "Размер модели в heqet.toml" begin
+    profile(size) = Heqet.model_config(TOML.parse("[model]\nsize = \"$size\"")["model"])
+    @test Heqet.model_config(Dict()) == profile("5M") == Config()
+    large = profile("16M")
+    @test sum(length, Flux.trainables(Transformer(large))) == 16_128_384
+    @test (large.vocab, large.context) == (Config().vocab, Config().context)
+    @test_throws ErrorException profile("17M")
+    @test_throws ErrorException Heqet.model_config(Dict("szie" => "16M"))
+end
+
 @testset "Heqet" begin
     @test sum(length, Flux.trainables(Transformer(Config()))) == 5_048_576
     @test_throws ErrorException Transformer(Config(heads=3))
@@ -144,6 +154,9 @@ end
         serialize(joinpath(dir, "pretrain-resume.jls"), (; state..., step=1))
         resumed, _ = load_model(train(dir, "pretrain"; spec...))
         @test Flux.trainables(resumed) == Flux.trainables(baseline)
+        datafile = joinpath(dir, "data.jls")
+        serialize(datafile, (; config=Config(), tok=deserialize(datafile).tok))
+        @test_throws ErrorException train(dir, "pretrain"; spec...)
     end
 end
 
