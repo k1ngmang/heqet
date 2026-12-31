@@ -1,9 +1,9 @@
-<table>
+<table style="border: none; border-collapse: collapse;">
   <tr>
-    <td width="200" align="center" valign="middle">
+    <td width="200" align="center" valign="middle" style="border: none;">
       <img src="assets/heqet-anime-v2.png" width="176" alt="Хекет с лягушкой на голове">
     </td>
-    <td valign="middle">
+    <td valign="middle" style="border: none;">
       <h1>Heqet</h1>
       <p>Компактная языковая модель на Julia и Flux для диалогов на русском языке.</p>
       <p>Запустите локальный чат с готовыми весами или обучите собственную модель с нуля на текстах и диалогах.</p>
