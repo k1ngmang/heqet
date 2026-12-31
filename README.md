@@ -1,18 +1,29 @@
 # Heqet
 
-<img src="assets/heqet-anime-v2.png" width="176" align="left" style="margin-right: 16px;" alt="Хекет с лягушкой на голове">
+<img src="assets/heqet-anime-v2.png" width="176" align="left" style="margin-right: 16px;" alt="Heqet with a frog on her head">
 
-**Heqet** — компактная языковая модель на Julia и Flux для диалогов на русском языке.
+**Heqet** is a small language model for chatting in Russian, built with Julia and Flux.
 
-Запустите локальный чат с готовыми весами или обучите собственную модель с нуля на текстах и диалогах.
+Run it locally with the [trained weights](https://github.com/k1ngmang/heqet/releases/tag/v0.1.0) or train your own model from scratch on text and conversations.
 
 <br clear="left">
 
-## Сборка приложения
+## Setup
 
-Установите [Julia](https://julialang.org/downloads/). Для воспроизводимой сборки используйте **Julia 1.13.5** — на этой версии создан [Manifest.toml](Manifest.toml).
+Install [Julia](https://julialang.org/downloads/). For a reproducible setup, use **Julia 1.13.5**, the version used to generate [Manifest.toml](Manifest.toml).
 
-Из корневой папки проекта установите зависимости и выполните предварительную компиляцию.
+From the project root, install and precompile the dependencies.
 
 ```sh
 julia --project=. -e 'using Pkg; Pkg.instantiate(); Pkg.precompile()'
+```
+
+## Start a chat
+
+Download [heqet-ru.jls](https://github.com/k1ngmang/heqet/releases/download/v0.1.0/heqet-ru.jls) and save it in the `weights/` directory. Start the chat from the project root.
+
+```sh
+julia --project=. heqet.jl chat weights/heqet-ru.jls
+```
+
+Type a message in Russian. Use `/reset` to clear the conversation or `/exit` to quit.
