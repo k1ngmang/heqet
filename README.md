@@ -8,6 +8,20 @@ Run it locally with the [trained weights](https://github.com/k1ngmang/heqet/rele
 
 <br clear="left">
 
+## Run with Docker
+
+The only requirement is [Docker](https://docs.docker.com/get-docker/) with Compose. The image installs Julia, the dependencies and the trained weights.
+
+```sh
+docker compose run --rm heqet
+```
+
+The first run builds the image, which takes a few minutes. The first answer takes several seconds while Julia compiles the model; the next ones are fast. To get a single answer instead of an interactive chat, pass the question.
+
+```sh
+docker compose run --rm heqet chat weights/heqet-ru.jls "Привет!"
+```
+
 ## Setup
 
 Install [Julia](https://julialang.org/downloads/). For a reproducible setup, use **Julia 1.13.5**, the version used to generate [Manifest.toml](Manifest.toml).

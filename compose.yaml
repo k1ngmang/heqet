@@ -1,0 +1,6 @@
+services:
+  heqet:
+    build: .
+    image: heqet:0.1.0
+    stdin_open: true
+    tty: true
